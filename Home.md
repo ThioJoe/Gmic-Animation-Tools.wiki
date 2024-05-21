@@ -1,6 +1,7 @@
 # Quick Start Guide
 
 ### Prerequisites:
+#### • Get the animator from this project's [Releases Page](https://github.com/ThioJoe/Gmic-Animation-Tools/releases)
 #### • Download [G'MIC](https://gmic.eu/) CLI and GUI.
   1.  Go to the G'MIC download page [here](https://gmic.eu/download.html)
   2.  Scroll down to `G'MIC for Windows - Other interfaces`
