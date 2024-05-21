@@ -3,7 +3,7 @@
 - ### Get the animator from this project's [Releases Page](https://github.com/ThioJoe/Gmic-Animation-Tools/releases)
   - Look in 'Assets' section for the latest release version and click to download `GmicAnimator.exe`
 - ### Download / Install [FFMPEG](https://ffmpeg.org/download.html#build-windows)
-  - You can download FFMPEG directly from [this releases page](https://github.com/GyanD/codexffmpeg/releases) -- You can just get the one ending with `-essentials_build.zip`
+  - You can download FFMPEG directly from [this releases page](https://github.com/GyanD/codexffmpeg/releases) -- Just get the one ending with `-essentials_build.zip`
   - Extract it and open the `bin` folder, then copy the exe files (`ffmpeg.exe`, `ffprobe.exe`, and `ffplay.exe`) into the same folder as `GmicAnimator.exe`
   - `ffmpeg.exe` is required for combining the individual frames into the animated GIF. `ffprobe.exe` is just needed if you want to add the 'crossfade' effect from the GIF Tools window
 - ### Download [G'MIC](https://gmic.eu/) CLI and GUI.
