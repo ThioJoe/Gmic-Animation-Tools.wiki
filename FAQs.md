@@ -13,7 +13,7 @@ You can create more GIFs from the same set of frames but different settings with
  - The minimum and maximums for most variables are only used by the GUI - You can technically use whatever parameter values you want in the animator or the GMIC CLI version. The exceptions to this of course are variables that inherently only allow certain values such as bool (on/off) variables
  - Many of the minimum and maximum GUI values for filters are arbitrary, so you can often expand them greatly. But other times those min/max might be set because beyond them the filter doesn't work right or looks bad, so it's best to experiment
  - **You can edit the min/max ranges for a filter by following these steps:**
-    1. Search the file for the name of the filter.
+    1. Search the `.gmic` file for the name of the filter.
     2. Look for the line that looks something like this, that has the 'friendly name' followed by the 'command name'. It might also mention a 'preview' command that is only used by the GUI
         - `#@gui Continuous Droste:souphead_droste10,souphead_droste10_preview(1)`
         - Here, the 'friendly name' is `Continuous Droste` and the command name is `souphead_droste10`
